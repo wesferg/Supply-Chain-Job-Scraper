@@ -42,7 +42,7 @@
   }
  },
  "Bose": {
-  "failed_on": "2026-11-21",
+  "failed_on": "2026-11-28",
   "hints": "{\"url\": \"https://boseallaboutme.wd1.myworkdayjobs.com/Bose_Careers\"}"
  },
  "Boston Dynamics": {
@@ -296,7 +296,7 @@
   }
  },
  "Lam Research": {
-  "failed_on": "2026-11-27",
+  "failed_on": "2026-11-28",
   "hints": "{\"ats\": \"eightfold\", \"domain\": \"lamresearch.com\", \"host\": \"careers.lamresearch.com\"}",
   "unsure": true
  },
