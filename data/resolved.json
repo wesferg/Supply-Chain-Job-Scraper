@@ -296,7 +296,7 @@
   }
  },
  "Lam Research": {
-  "failed_on": "2026-12-01",
+  "failed_on": "2026-12-02",
   "hints": "{\"ats\": \"eightfold\", \"domain\": \"lamresearch.com\", \"host\": \"careers.lamresearch.com\"}",
   "unsure": true
  },
