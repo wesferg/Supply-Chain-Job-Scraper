@@ -940,12 +940,12 @@
   "title": "Operations Associate - KSA"
  },
  "ashby:Thumbtack:1287342e-f3c4-474c-8c22-1ba78b010482": {
-  "last_seen": "2026-12-06",
+  "last_seen": "2026-12-16",
   "reason": "location: Remote, Ontario; Remote, British Columbia",
   "title": "Success Operations Analyst II"
  },
  "ashby:Thumbtack:15170756-4b11-4e6f-8245-42dedb086db7": {
-  "last_seen": "2026-12-06",
+  "last_seen": "2026-12-16",
   "reason": "location: Remote, Philippines",
   "title": "Workforce Management Planning Analyst"
  },
@@ -958,6 +958,11 @@
   "last_seen": "2026-12-16",
   "reason": "duplicate",
   "title": "Operations Analyst - Summer 2027 Graduates"
+ },
+ "ashby:Trading212:67499307-e7d7-4959-9fd3-3e68e111c2b5": {
+  "last_seen": "2026-12-16",
+  "reason": "location: London",
+  "title": "Graduate Transfer Operations Analyst"
  },
  "ashby:Trading212:e03427a7-8ddb-40c3-acfd-1d6f2165c123": {
   "last_seen": "2026-11-22",
@@ -1093,6 +1098,11 @@
   "last_seen": "2026-12-10",
   "reason": "location: Remote, Portugal; Portugal",
   "title": "Operations Specialist"
+ },
+ "greenhouse:Andurilindustries:5328934007": {
+  "last_seen": "2026-12-16",
+  "reason": "duplicate",
+  "title": "Production Operations Analyst"
  },
  "greenhouse:Anthropic:5357933008": {
   "last_seen": "2026-12-16",
@@ -1648,6 +1658,11 @@
   "last_seen": "2026-12-11",
   "reason": "age: posted 81 days ago",
   "title": "Merchandise Planner"
+ },
+ "lever:Espace:bbb8410d-f414-4781-98a7-9875b54810ee": {
+  "last_seen": "2026-12-16",
+  "reason": "age: posted 147 days ago",
+  "title": "Program Controls Analyst / Integrated Master Scheduler"
  },
  "lever:Hive:26937957-8c78-4835-bc10-bdb3c8d78931": {
   "last_seen": "2026-12-16",
@@ -2690,7 +2705,7 @@
   "title": "Procurement Analyst PET"
  },
  "workday:Ameresco:Project-Scheduler-Planner_R4115": {
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-16",
   "reason": "location: Canada - Ontario - Richmond Hill; Canada - Ontario - London",
   "title": "Project Scheduler/Planner"
  },
@@ -2755,7 +2770,7 @@
   "title": "Procurement Specialist"
  },
  "workday:Boydcorp:Procurement---Supply-Chain-Executive_R-103227": {
-  "last_seen": "2026-12-06",
+  "last_seen": "2026-12-16",
   "reason": "location: 30 Locations",
   "title": "Procurement & Supply Chain Executive"
  },
@@ -2780,7 +2795,7 @@
   "title": "HR Generalist, Supply Chain UK&I - FTC"
  },
  "workday:Campbellsoup:Analyst--Logistics-and-Transportation_Req-69245": {
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-16",
   "reason": "location: USA - NC - Charlotte; USA - NJ - Camden",
   "title": "Analyst, Logistics and Transportation"
  },
@@ -3113,6 +3128,11 @@
   "last_seen": "2026-12-08",
   "reason": "location: 125 rue Belanger,Chateauguay,QC; Montreal, Quebec; Dartmouth, Nova Scotia; Vaugh",
   "title": "Bilingual Area Procurement Analyst"
+ },
+ "workday:Gi:Associate-Transportation-Planner_6559": {
+  "last_seen": "2026-12-16",
+  "reason": "experience: 10+ years required",
+  "title": "Associate Transportation Planner"
  },
  "workday:Globalhr:Material-Planner--FTC-Maternity-Cover-_01871930": {
   "last_seen": "2026-11-24",
@@ -3623,6 +3643,11 @@
   "last_seen": "2026-11-25",
   "reason": "location: US - Minnesota - Cokato; US - Minnesota - Crystal; US - Minnesota - Cokato; US -",
   "title": "Production Planner"
+ },
+ "workday:Massgeneralbrigham:BWH---BWFH-Operations-Specialist-Substance-Use-Disorders_RQ4081867": {
+  "last_seen": "2026-12-16",
+  "reason": "location: 2 Locations",
+  "title": "BWH - BWFH Operations Specialist Substance Use Disorders"
  },
  "workday:Mbda:Procurement---Undergraduate-Placement-2027_R37841": {
   "last_seen": "2026-11-28",

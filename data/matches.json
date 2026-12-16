@@ -4815,6 +4815,36 @@
   "verdict": "",
   "why": "Core planning/supply chain role; prefers 5+ yrs; pay not listed"
  },
+ "smartrecruiters:NorthwesternMedicine:744000167485289": {
+  "ats": "smartrecruiters",
+  "company": "NorthwesternMedicine",
+  "concerns": "",
+  "first_seen": "2026-12-16",
+  "flags": [
+   "core",
+   "stretch"
+  ],
+  "job_id": "744000167485289",
+  "key": "smartrecruiters:NorthwesternMedicine:744000167485289",
+  "last_seen": "2026-12-16",
+  "locations": [
+   "Chicago, IL, us"
+  ],
+  "metro": "Chicago",
+  "min_years": 2,
+  "origin": "universe",
+  "posted": "2026-12-16",
+  "pref_years": 5,
+  "remote": false,
+  "salary_max": null,
+  "salary_min": null,
+  "score": 66,
+  "time_type": "Full-time",
+  "title": "Supply Chain Specialist II Logistics - PRO Inventory Management, Full-time, Days",
+  "url": "https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167485289",
+  "verdict": "",
+  "why": "Core planning/supply chain role; requires 2+ yrs; prefers 5+ yrs; pay not listed"
+ },
  "smartrecruiters:Tenergy:744000159742499": {
   "ats": "smartrecruiters",
   "company": "Tenergy",
@@ -5563,6 +5593,35 @@
   "verdict": "",
   "why": "Core planning/supply chain role; entry-level title; requires 1+ yrs; prefers 3+ yrs; pay not listed"
  },
+ "workday:Gi:Terminal-Planner_6430-1": {
+  "ats": "workday",
+  "company": "Gi",
+  "concerns": "",
+  "first_seen": "2026-12-16",
+  "flags": [
+   "adjacent"
+  ],
+  "job_id": "Terminal-Planner_6430-1",
+  "key": "workday:Gi:Terminal-Planner_6430-1",
+  "last_seen": "2026-12-16",
+  "locations": [
+   "US | IL | Chicago - 8755 West Higgins Road"
+  ],
+  "metro": "Chicago",
+  "min_years": null,
+  "origin": "universe",
+  "posted": "2026-11-17",
+  "pref_years": null,
+  "remote": false,
+  "salary_max": 130000.0,
+  "salary_min": 95000.0,
+  "score": 63,
+  "time_type": "Full time",
+  "title": "Terminal Planner",
+  "url": "https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--IL--Chicago---8755-West-Higgins-Road/Terminal-Planner_6430-1",
+  "verdict": "",
+  "why": "Adjacent supply chain role"
+ },
  "workday:Guardianlife:Financial-Analyst---Operations--Service---Claims_R000109999": {
   "ats": "workday",
   "company": "Guardianlife",
@@ -5575,7 +5634,7 @@
   ],
   "job_id": "Financial-Analyst---Operations--Service---Claims_R000109999",
   "key": "workday:Guardianlife:Financial-Analyst---Operations--Service---Claims_R000109999",
-  "last_seen": "2026-11-24",
+  "last_seen": "2026-12-16",
   "locations": [
    "Bethlehem",
    "New York",
@@ -6911,6 +6970,37 @@
   "url": "https://zapply.jobs/l/d/eightfold-eaton-687240366280?s=gh-new-grad-jobs-2027",
   "verdict": "",
   "why": "Adjacent supply chain role; entry-level title; pay not listed"
+ },
+ "zapply:Five Rings:greenhouse-fiveringsllc-5513092008": {
+  "ats": "zapply",
+  "company": "Five Rings",
+  "concerns": "",
+  "first_seen": "2026-12-16",
+  "flags": [
+   "general",
+   "entry"
+  ],
+  "job_id": "greenhouse-fiveringsllc-5513092008",
+  "key": "zapply:Five Rings:greenhouse-fiveringsllc-5513092008",
+  "last_seen": "2026-12-16",
+  "locations": [
+   "New York"
+  ],
+  "metro": "New York City",
+  "min_years": null,
+  "origin": "feed",
+  "posted": "2026-12-16",
+  "pref_years": null,
+  "remote": false,
+  "salary_max": null,
+  "salary_min": null,
+  "score": 34,
+  "source": "Zapply",
+  "time_type": "",
+  "title": "Experienced - Operations Associate",
+  "url": "https://zapply.jobs/l/d/greenhouse-fiveringsllc-5513092008?s=gh-new-grad-jobs-2027",
+  "verdict": "",
+  "why": "General operations role; entry-level title; pay not listed"
  },
  "zapply:LLNL:sr-llnl-3743990017020106": {
   "ats": "zapply",
