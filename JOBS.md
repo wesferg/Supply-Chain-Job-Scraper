@@ -1,75 +1,82 @@
 # Your job matches
 
-Updated Tue Dec 15, 2026: **49 open roles**, ranked by fit, **5 new today**. 26 lower-scoring roles are in `results/jobs.csv`.
+Updated Wed Dec 16, 2026: **56 open roles**, ranked by fit, **7 new today**. 26 lower-scoring roles are in `results/jobs.csv`.
 
 ## Apply first (80+)
 
 | # | Score | Role | Company | Where | Pay | Posted | Why it fits |
 |---:|---:|---|---|---|---|---|---|
-| 1 | 93 | [Supply Chain Analyst](https://jobs.smartrecruiters.com/intuitive/744000166016139) | Intuitive Surgical | SF Bay Area | - | 7d ago | Core planning/supply chain role; entry-level title; requires 0+ yrs; pay not listed `entry-level, requires 0+ yrs` |
-| 2 | 90 | [Operations Research Postdoctoral Researcher](https://jobs.smartrecruiters.com/LLNL/3743990016985111) | LLNL \* | SF Bay Area | $122k-$143k | 25d ago | Core planning/supply chain role |
-| 3 | 87 | [Procurement Inventory Analyst](https://jobs.lever.co/thinkahead/dbcf2a4a-165b-4aae-a609-2e9ed8f0b879) | Thinkahead \* | New York City | $100k-$130k | 5d ago | Core planning/supply chain role; entry-level title `entry-level` |
-| 4 | 83 | [Supply Chain Analyst](https://jobs.ashbyhq.com/clarium/5f591307-618b-4f58-9939-482592f8f69f) | Clarium \* | Remote (US) | $120k-$150k | 21d ago | Core planning/supply chain role; entry-level title `entry-level` |
-| 5 | 82 | [Inventory Control Specialist I](https://biamp.wd12.myworkdayjobs.com/Biamp/job/Tigard-OR/Inventory-Control-Specialist-I_JR100461) | Biamp \* | Portland | - | 14d ago | Core planning/supply chain role; entry-level title; requires 1+ yrs; pay not listed `entry-level, requires 1+ yrs` |
-| 6 | 82 | [Associate, Dasher & Logistics — Rotational Leadership Program](https://job-boards.greenhouse.io/doordashusa/jobs/8356727) | DoorDash | SF Bay Area | $75k-$110k | 40d ago | Adjacent supply chain role; entry-level title; requires 1+ yrs `entry-level, requires 1+ yrs` |
-| 7 | 81 | [Production Operations Analyst](https://boards.greenhouse.io/andurilindustries/jobs/5315926007?gh_jid=5315926007) | Anduril Industries \* | Boston | $101k-$135k | 8d ago | Adjacent supply chain role; entry-level title; prefers 2+ yrs `entry-level, prefers 2+ yrs` |
+| 1 | 93 | [Supply Chain Analyst](https://jobs.smartrecruiters.com/intuitive/744000166016139) | Intuitive Surgical | SF Bay Area | - | 8d ago | Core planning/supply chain role; entry-level title; requires 0+ yrs; pay not listed `entry-level, requires 0+ yrs` |
+| 2 | 90 | **NEW** [Production Planner](https://jobs.ashbyhq.com/1x/be0af30f-be0c-44ec-917c-33a58359eefb) | 1x \* | SF Bay Area | $85k-$110k | today | Core planning/supply chain role; prefers 3+ yrs `prefers 3+ yrs` |
+| 3 | 90 | [Operations Research Postdoctoral Researcher](https://jobs.smartrecruiters.com/LLNL/3743990016985111) | LLNL \* | SF Bay Area | $122k-$143k | 26d ago | Core planning/supply chain role |
+| 4 | 87 | [Procurement Inventory Analyst](https://jobs.lever.co/thinkahead/dbcf2a4a-165b-4aae-a609-2e9ed8f0b879) | Thinkahead \* | New York City | $100k-$130k | 6d ago | Core planning/supply chain role; entry-level title `entry-level` |
+| 5 | 83 | [Supply Chain Analyst](https://jobs.ashbyhq.com/clarium/5f591307-618b-4f58-9939-482592f8f69f) | Clarium \* | Remote (US) | $120k-$150k | 22d ago | Core planning/supply chain role; entry-level title `entry-level` |
+| 6 | 82 | **NEW** [Associate Supply Planner](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Pleasant-Prairie-WI/Associate-Supply-Planner_R269123) | Uline \* | Chicago | - | 6d ago | Core planning/supply chain role; entry-level title; pay not listed `entry-level` |
+| 7 | 82 | [Inventory Control Specialist I](https://biamp.wd12.myworkdayjobs.com/Biamp/job/Tigard-OR/Inventory-Control-Specialist-I_JR100461) | Biamp \* | Portland | - | 15d ago | Core planning/supply chain role; entry-level title; requires 1+ yrs; pay not listed `entry-level, requires 1+ yrs` |
+| 8 | 82 | [Associate, Dasher & Logistics — Rotational Leadership Program](https://job-boards.greenhouse.io/doordashusa/jobs/8356727) | DoorDash | SF Bay Area | $75k-$110k | 41d ago | Adjacent supply chain role; entry-level title; requires 1+ yrs `entry-level, requires 1+ yrs` |
+| 9 | 81 | [Production Operations Analyst](https://boards.greenhouse.io/andurilindustries/jobs/5315926007?gh_jid=5315926007) | Anduril Industries \* | Boston | $101k-$135k | 9d ago | Adjacent supply chain role; entry-level title; prefers 2+ yrs `entry-level, prefers 2+ yrs` |
 
 ## Strong fits (65+)
 
 | # | Score | Role | Company | Where | Pay | Posted | Why it fits |
 |---:|---:|---|---|---|---|---|---|
-| 8 | 79 | **NEW** [Inventory Planner](https://davidyurman.wd1.myworkdayjobs.com/DavidYurmanCareers/job/New-York-NY/Inventory-Planner_R-101233) | Davidyurman \* | New York City | $70k-$80k | 15d ago | Core planning/supply chain role; prefers 2+ yrs `prefers 2+ yrs` |
-| 9 | 79 | [Applied Scientist II, Deep Learning Forecasting](https://job-boards.greenhouse.io/thetradedesk/jobs/5320148007) | The Trade Desk \* | New York City | $103k-$189k | 7d ago | Core planning/supply chain role |
-| 10 | 78 | [Procurement Associate](https://jobs.ashbyhq.com/nubank/459ad232-b82d-4799-a711-c7d7c91a747c) | Nubank \* | SF Bay Area | $146k-$218k | 15d ago | Adjacent supply chain role; entry-level title `entry-level` |
-| 11 | 77 | [Project & Data Analyst (1822), GovOps Contracting & Procurement Reform Team, Office of the City Administrator](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017296126) | CityAndCountyOfSanFrancisco1 \* | SF Bay Area | - | 8d ago | Adjacent supply chain role; entry-level title; requires 1+ yrs; pay not listed `entry-level, requires 1+ yrs` |
-| 12 | 76 | [Deployment Site Intall Buyer, Planner, XFRA](https://jobs.ashbyhq.com/span/d0f71c66-79fa-4a0f-b327-5bab2462b448) | Span \* | SF Bay Area | $85k-$135k | 24d ago | Adjacent supply chain role; prefers 3+ yrs `prefers 3+ yrs` |
-| 13 | 76 | [Supply Planner](https://helenoftroy.wd503.myworkdayjobs.com/Main_HoT/job/USA---Marlborough-Massachusetts/Supply-Planner_R0006297) | Helenoftroy \* | Boston | - | 26d ago | Core planning/supply chain role; requires 2+ yrs; pay not listed `requires 2+ yrs` |
-| 14 | 75 | **NEW** [Associate Planner, International Joint Venture](https://skechers.wd5.myworkdayjobs.com/One-career-site/job/Manhattan-Beach-CA/Associate-Planner--International-Joint-Venture_JR124417) | Skechers \* | New York City | $70k-$80k | 26d ago | Adjacent supply chain role; entry-level title; requires 2+ yrs `entry-level, requires 2+ yrs` |
-| 15 | 75 | [Supply Chain Business Process Architect](https://jobs.smartrecruiters.com/westerndigital/744000166574539) | Western Digital | SF Bay Area | - | 4d ago | Core planning/supply chain role; pay not listed |
-| 16 | 74 | [Operations Research Scientist](https://job-boards.greenhouse.io/doordashusa/jobs/8430275) | DoorDash | SF Bay Area | $131k-$192k | 14d ago | Core planning/supply chain role; requires 3+ yrs `requires 3+ yrs` |
-| 17 | 73 | [Deployment Operations & Logistics Associate](https://boards.greenhouse.io/andurilindustries/jobs/5316170007?gh_jid=5316170007) | Anduril Industries \* | Boston | $62k-$82k | 12d ago | Adjacent supply chain role; entry-level title; requires 2+ yrs `entry-level, requires 2+ yrs` |
-| 18 | 72 | [Supply Chain Associate](https://job-boards.greenhouse.io/atoms/jobs/8980654002) | Atoms \* | SF Bay Area | $150k-$200k | 4d ago | Core planning/supply chain role; pay band suggests a more senior hire; entry-level title; requires 3+ yrs `entry-level, requires 3+ yrs` |
-| 19 | 72 | [Supply Chain Associate](https://job-boards.greenhouse.io/cssmerge/jobs/8980655002) | ATOMS Careers page \* | SF Bay Area | $150k-$200k | 4d ago | Core planning/supply chain role; pay band suggests a more senior hire; entry-level title; requires 3+ yrs `entry-level, requires 3+ yrs` |
-| 20 | 72 | [Associate Planner, Media](https://jobs.smartrecruiters.com/EVERSANA1/744000166499179) | EVERSANA1 \* | New York City | - | 5d ago | Adjacent supply chain role; entry-level title; requires 0+ yrs; pay not listed `entry-level, requires 0+ yrs` |
-| 21 | 72 | [Capacity Planning and Analytics Coordinator](https://jobs.ashbyhq.com/applied/c490ee87-d220-4971-be06-f75729d06099) | Applied \* | SF Bay Area | $95k-$120k | 25d ago | Core planning/supply chain role; requires 3+ yrs `requires 3+ yrs` |
-| 22 | 70 | **NEW** [Analyst, Procurement](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/New-York-New-York-USA-Corporate-Headquarters/Analyst--Procurement_JR24936) | Tapestry | New York City | - | 1d ago | Adjacent supply chain role; entry-level title; requires 1+ yrs; pay not listed `entry-level, requires 1+ yrs` |
-| 23 | 68 | [Operations & Logistics Coordinator](https://jobs.ashbyhq.com/corvus-robotics/367b0cde-835a-402e-9413-56ed1b224774) | Corvus robotics \* | SF Bay Area | $70k-$90k | 28d ago | Adjacent supply chain role |
-| 24 | 65 | [FEMA PA Procurement & Contracting Specialist](https://jobs.smartrecruiters.com/AECOM2/744000165033529) | AECOM2 \* | SF Bay Area | - | 12d ago | Adjacent supply chain role; requires 2+ yrs; pay not listed `requires 2+ yrs` |
-| 25 | 65 | [Dock & Logistics Coordinator , Malta, NY - Semiconductor](https://jobs.lever.co/wwprosolutions/d2e78437-ff58-4045-a50d-19dcb906c1a4) | Wwprosolutions \* | New York City | $80k-$150k | 24d ago | Adjacent supply chain role |
+| 10 | 79 | [Inventory Planner](https://davidyurman.wd1.myworkdayjobs.com/DavidYurmanCareers/job/New-York-NY/Inventory-Planner_R-101233) | Davidyurman \* | New York City | $70k-$80k | 16d ago | Core planning/supply chain role; prefers 2+ yrs `prefers 2+ yrs` |
+| 11 | 79 | [Applied Scientist II, Deep Learning Forecasting](https://job-boards.greenhouse.io/thetradedesk/jobs/5320148007) | The Trade Desk \* | New York City | $103k-$189k | 8d ago | Core planning/supply chain role |
+| 12 | 78 | [Procurement Associate](https://jobs.ashbyhq.com/nubank/459ad232-b82d-4799-a711-c7d7c91a747c) | Nubank \* | SF Bay Area | $146k-$218k | 16d ago | Adjacent supply chain role; entry-level title `entry-level` |
+| 13 | 77 | [Project & Data Analyst (1822), GovOps Contracting & Procurement Reform Team, Office of the City Administrator](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017296126) | CityAndCountyOfSanFrancisco1 \* | SF Bay Area | - | 9d ago | Adjacent supply chain role; entry-level title; requires 1+ yrs; pay not listed `entry-level, requires 1+ yrs` |
+| 14 | 76 | [Deployment Site Intall Buyer, Planner, XFRA](https://jobs.ashbyhq.com/span/d0f71c66-79fa-4a0f-b327-5bab2462b448) | Span \* | SF Bay Area | $85k-$135k | 25d ago | Adjacent supply chain role; prefers 3+ yrs `prefers 3+ yrs` |
+| 15 | 76 | [Supply Planner](https://helenoftroy.wd503.myworkdayjobs.com/Main_HoT/job/USA---Marlborough-Massachusetts/Supply-Planner_R0006297) | Helenoftroy \* | Boston | - | 27d ago | Core planning/supply chain role; requires 2+ yrs; pay not listed `requires 2+ yrs` |
+| 16 | 75 | [Associate Planner, International Joint Venture](https://skechers.wd5.myworkdayjobs.com/One-career-site/job/Manhattan-Beach-CA/Associate-Planner--International-Joint-Venture_JR124417) | Skechers \* | New York City | $70k-$80k | 27d ago | Adjacent supply chain role; entry-level title; requires 2+ yrs `entry-level, requires 2+ yrs` |
+| 17 | 75 | [Supply Chain Business Process Architect](https://jobs.smartrecruiters.com/westerndigital/744000166574539) | Western Digital | SF Bay Area | - | 5d ago | Core planning/supply chain role; pay not listed |
+| 18 | 74 | [Operations Research Scientist](https://job-boards.greenhouse.io/doordashusa/jobs/8430275) | DoorDash | SF Bay Area | $131k-$192k | 15d ago | Core planning/supply chain role; requires 3+ yrs `requires 3+ yrs` |
+| 19 | 73 | [Deployment Operations & Logistics Associate](https://boards.greenhouse.io/andurilindustries/jobs/5316170007?gh_jid=5316170007) | Anduril Industries \* | Boston | $62k-$82k | 13d ago | Adjacent supply chain role; entry-level title; requires 2+ yrs `entry-level, requires 2+ yrs` |
+| 20 | 72 | [Supply Chain Associate](https://job-boards.greenhouse.io/atoms/jobs/8980654002) | Atoms \* | SF Bay Area | $150k-$200k | 5d ago | Core planning/supply chain role; pay band suggests a more senior hire; entry-level title; requires 3+ yrs `entry-level, requires 3+ yrs` |
+| 21 | 72 | [Supply Chain Associate](https://job-boards.greenhouse.io/cssmerge/jobs/8980655002) | ATOMS Careers page \* | SF Bay Area | $150k-$200k | 5d ago | Core planning/supply chain role; pay band suggests a more senior hire; entry-level title; requires 3+ yrs `entry-level, requires 3+ yrs` |
+| 22 | 72 | [Associate Planner, Media](https://jobs.smartrecruiters.com/EVERSANA1/744000166499179) | EVERSANA1 \* | New York City | - | 6d ago | Adjacent supply chain role; entry-level title; requires 0+ yrs; pay not listed `entry-level, requires 0+ yrs` |
+| 23 | 72 | [Capacity Planning and Analytics Coordinator](https://jobs.ashbyhq.com/applied/c490ee87-d220-4971-be06-f75729d06099) | Applied \* | SF Bay Area | $95k-$120k | 26d ago | Core planning/supply chain role; requires 3+ yrs `requires 3+ yrs` |
+| 24 | 70 | [Analyst, Procurement](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/New-York-New-York-USA-Corporate-Headquarters/Analyst--Procurement_JR24936) | Tapestry | New York City | - | 2d ago | Adjacent supply chain role; entry-level title; requires 1+ yrs; pay not listed `entry-level, requires 1+ yrs` |
+| 25 | 68 | [Operations & Logistics Coordinator](https://jobs.ashbyhq.com/corvus-robotics/367b0cde-835a-402e-9413-56ed1b224774) | Corvus robotics \* | SF Bay Area | $70k-$90k | 29d ago | Adjacent supply chain role |
+| 26 | 66 | **NEW** [Supply Chain Specialist II Logistics - PSS Equipment and Technology, Full-time, Days](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167315986) | NorthwesternMedicine \* | Chicago | - | 1d ago | Core planning/supply chain role; prefers 5+ yrs; pay not listed `prefers 5+ yrs` |
+| 27 | 66 | **NEW** [Transportation Operations Analyst](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Pleasant-Prairie-WI/Environmental-Compliance-Specialist_R263826-1) | Uline \* | Chicago | - | 6d ago | Adjacent supply chain role; entry-level title; requires 2+ yrs; pay not listed `entry-level, requires 2+ yrs` |
+| 28 | 65 | [FEMA PA Procurement & Contracting Specialist](https://jobs.smartrecruiters.com/AECOM2/744000165033529) | AECOM2 \* | SF Bay Area | - | 13d ago | Adjacent supply chain role; requires 2+ yrs; pay not listed `requires 2+ yrs` |
+| 29 | 65 | [Dock & Logistics Coordinator , Malta, NY - Semiconductor](https://jobs.lever.co/wwprosolutions/d2e78437-ff58-4045-a50d-19dcb906c1a4) | Wwprosolutions \* | New York City | $80k-$150k | 25d ago | Adjacent supply chain role |
 
 ## Worth a look (50+)
 
 | # | Score | Role | Company | Where | Pay | Posted | Why it fits |
 |---:|---:|---|---|---|---|---|---|
-| 26 | 64 | [Fulfillment Analyst](https://job-boards.greenhouse.io/srsacquiom/jobs/5316600007) | SRS Acquiom \* | Remote (US) | - | 8d ago | Adjacent supply chain role; entry-level title; prefers 2+ yrs; pay not listed `entry-level, prefers 2+ yrs` |
-| 27 | 63 | [Operations Planner, Demand Planning](https://jobs.ashbyhq.com/hims-and-hers/6f36b83d-5941-46ec-8eb4-67dc0cf42ffc) | Hims and hers \* | Remote (US) | $85k-$100k | 7d ago | Core planning/supply chain role; requires 3+ yrs `requires 3+ yrs` |
-| 28 | 63 | [Logistics & Inventory Specialist](https://jobs.ashbyhq.com/dyna-robotics/477872e8-44ba-430f-8efc-ad239e7acd69) | Dyna robotics \* | SF Bay Area | - | 25d ago | Adjacent supply chain role; pay not listed |
-| 29 | 63 | [Logistics Specialist](https://rxo.wd501.myworkdayjobs.com/rxojobs/job/Benicia-California/Logistics-Specialist_JR105862) | Rxo \* | SF Bay Area | - | 27d ago | Adjacent supply chain role; requires 1+ yrs; pay not listed `requires 1+ yrs` |
-| 30 | 60 | [Operations Development Program](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Remote--Travel/Operations-Development-Program_R7969) | Symbotic \* | Remote (US) | - | 33d ago | Adjacent supply chain role; entry-level title; pay not listed `entry-level` |
-| 31 | 59 | [Procurement Specialist US](https://jobs.ashbyhq.com/sereact/c1cf71a2-de2c-47af-b255-995aeef292a0) | Sereact \* | Boston | $105k-$130k | 27d ago | Adjacent supply chain role; prefers 5+ yrs `prefers 5+ yrs` |
-| 32 | 58 | [Media Connections Planner](https://jobs.smartrecruiters.com/EVERSANA1/744000166499089) | EVERSANA1 \* | New York City | - | 5d ago | Adjacent supply chain role; requires 1+ yrs; pay not listed `requires 1+ yrs` |
-| 33 | 58 | [Business Operations Analyst (Human Data)](https://boards.greenhouse.io/spacex/jobs/8967351002?gh_jid=8967351002) | SpaceX \* | SF Bay Area | $122k-$180k | 12d ago | General operations role; entry-level title; requires 1+ yrs `entry-level, requires 1+ yrs` |
-| 34 | 57 | [Buyer/Planner](https://boards.greenhouse.io/andurilindustries/jobs/5316282007?gh_jid=5316282007) | Anduril Industries \* | Boston | $108k-$143k | 12d ago | Adjacent supply chain role; requires 3+ yrs `requires 3+ yrs` |
-| 35 | 56 | [Discovery Operations Analyst](https://job-boards.greenhouse.io/anthropic/jobs/5507727008) | Anthropic \* | SF Bay Area | $140k-$180k | 4d ago | General operations role; entry-level title; requires 2+ yrs `entry-level, requires 2+ yrs` |
-| 36 | 56 | [ITG Logistics Specialist](https://job-boards.greenhouse.io/archer56/jobs/8216755003) | Archer Aviation | SF Bay Area | $62k-$73k | 7d ago | Adjacent supply chain role; requires 3+ yrs `requires 3+ yrs` |
-| 37 | 54 | **NEW** [BXOT Operating Executive - Procurement](https://zapply.jobs/l/d/workday-blackstone-bx-external-site-46745?s=gh-new-grad-jobs-2027) | Blackstone <sub>via Zapply</sub> | New York City | - | - | Adjacent supply chain role; pay not listed |
-| 38 | 54 | [Growth Strategy & Operations Associate](https://jobs.lever.co/hive/b000e904-0c59-4c81-b7ad-a6f2844a94d6) | Hive \* | SF Bay Area | $80k-$120k | 27d ago | General operations role; entry-level title; requires 2+ yrs `entry-level, requires 2+ yrs` |
+| 30 | 64 | [Fulfillment Analyst](https://job-boards.greenhouse.io/srsacquiom/jobs/5316600007) | SRS Acquiom \* | Remote (US) | - | 9d ago | Adjacent supply chain role; entry-level title; prefers 2+ yrs; pay not listed `entry-level, prefers 2+ yrs` |
+| 31 | 63 | [Operations Planner, Demand Planning](https://jobs.ashbyhq.com/hims-and-hers/6f36b83d-5941-46ec-8eb4-67dc0cf42ffc) | Hims and hers \* | Remote (US) | $85k-$100k | 8d ago | Core planning/supply chain role; requires 3+ yrs `requires 3+ yrs` |
+| 32 | 63 | [Logistics & Inventory Specialist](https://jobs.ashbyhq.com/dyna-robotics/477872e8-44ba-430f-8efc-ad239e7acd69) | Dyna robotics \* | SF Bay Area | - | 26d ago | Adjacent supply chain role; pay not listed |
+| 33 | 63 | [Logistics Specialist](https://rxo.wd501.myworkdayjobs.com/rxojobs/job/Benicia-California/Logistics-Specialist_JR105862) | Rxo \* | SF Bay Area | - | 28d ago | Adjacent supply chain role; requires 1+ yrs; pay not listed `requires 1+ yrs` |
+| 34 | 60 | [Operations Development Program](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Remote--Travel/Operations-Development-Program_R7969) | Symbotic \* | Remote (US) | - | 34d ago | Adjacent supply chain role; entry-level title; pay not listed `entry-level` |
+| 35 | 59 | [Procurement Specialist US](https://jobs.ashbyhq.com/sereact/c1cf71a2-de2c-47af-b255-995aeef292a0) | Sereact \* | Boston | $105k-$130k | 28d ago | Adjacent supply chain role; prefers 5+ yrs `prefers 5+ yrs` |
+| 36 | 58 | **NEW** [Administrative Assistant - Logistics](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Pleasant-Prairie-WI/Administrative-Assistant---Logistics_R269798-1) | Uline \* | Chicago | - | 6d ago | Adjacent supply chain role; prefers 3+ yrs; pay not listed `prefers 3+ yrs` |
+| 37 | 58 | [Media Connections Planner](https://jobs.smartrecruiters.com/EVERSANA1/744000166499089) | EVERSANA1 \* | New York City | - | 6d ago | Adjacent supply chain role; requires 1+ yrs; pay not listed `requires 1+ yrs` |
+| 38 | 58 | [Business Operations Analyst (Human Data)](https://boards.greenhouse.io/spacex/jobs/8967351002?gh_jid=8967351002) | SpaceX \* | SF Bay Area | $122k-$180k | 13d ago | General operations role; entry-level title; requires 1+ yrs `entry-level, requires 1+ yrs` |
+| 39 | 57 | [Buyer/Planner](https://boards.greenhouse.io/andurilindustries/jobs/5316282007?gh_jid=5316282007) | Anduril Industries \* | Boston | $108k-$143k | 13d ago | Adjacent supply chain role; requires 3+ yrs `requires 3+ yrs` |
+| 40 | 56 | [Discovery Operations Analyst](https://job-boards.greenhouse.io/anthropic/jobs/5507727008) | Anthropic \* | SF Bay Area | $140k-$180k | 5d ago | General operations role; entry-level title; requires 2+ yrs `entry-level, requires 2+ yrs` |
+| 41 | 56 | [ITG Logistics Specialist](https://job-boards.greenhouse.io/archer56/jobs/8216755003) | Archer Aviation | SF Bay Area | $62k-$73k | 8d ago | Adjacent supply chain role; requires 3+ yrs `requires 3+ yrs` |
+| 42 | 54 | [BXOT Operating Executive - Procurement](https://zapply.jobs/l/d/workday-blackstone-bx-external-site-46745?s=gh-new-grad-jobs-2027) | Blackstone <sub>via Zapply</sub> | New York City | - | - | Adjacent supply chain role; pay not listed |
+| 43 | 54 | [Growth Strategy & Operations Associate](https://jobs.lever.co/hive/b000e904-0c59-4c81-b7ad-a6f2844a94d6) | Hive \* | SF Bay Area | $80k-$120k | 28d ago | General operations role; entry-level title; requires 2+ yrs `entry-level, requires 2+ yrs` |
+| 44 | 52 | **NEW** [Deal Operations Analyst](https://jobs.ashbyhq.com/harvey/2ccccf84-18e7-427b-a9d2-78752ffd0afd) | Harvey \* | SF Bay Area | $108k-$149k | 1d ago | General operations role; entry-level title; requires 2+ yrs `entry-level, requires 2+ yrs` |
 
 ## Long shots
 
 | # | Score | Role | Company | Where | Pay | Posted | Why it fits |
 |---:|---:|---|---|---|---|---|---|
-| 39 | 49 | [Associate Manager, Strategy & Operations, DoorDash for Business](https://job-boards.greenhouse.io/doordashusa/jobs/8439113) | DoorDash | New York City | $105k-$155k | 12d ago | General operations role; entry-level title; prefers 3+ yrs `entry-level, prefers 3+ yrs` |
-| 40 | 48 | **NEW** [Operations Coordinator - Technical Nuclear Forensics - Active Clearance Required](https://jobs.smartrecruiters.com/LLNL/3743990017442996) | LLNL \* | SF Bay Area | $129k-$196k | today | General operations role |
-| 41 | 48 | [Executive Operations Associate, Office of the CEO](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/3e74189a-f1b6-4be0-bfc1-e1948d87af83) | Superhuman 20Platform 20Inc \* | SF Bay Area | $118k-$163k | 7d ago | General operations role; entry-level title `entry-level` |
-| 42 | 48 | [Project Planner](https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Remote--Travel/Project-Planner_R8629) | Symbotic \* | Remote (US) | - | 14d ago | Adjacent supply chain role; pay not listed |
-| 43 | 48 | [Product Operations Specialist](https://job-boards.greenhouse.io/kikoff/jobs/4524378009) | Kikoff \* | SF Bay Area | $103k-$122k | 20d ago | General operations role; requires 0+ yrs `requires 0+ yrs` |
-| 44 | 47 | [Procurement Specialist](https://jobs.ashbyhq.com/lumbermanufactory/4309c3e4-66ca-4452-aea1-64667627f545) | Lumbermanufactory \* | Remote (US) | $81k-$115k | 15d ago | Adjacent supply chain role; requires 3+ yrs `requires 3+ yrs` |
-| 45 | 46 | [Founding Business Operations](https://jobs.ashbyhq.com/litmushiring/2555a8fb-a7a2-421e-a97c-9949c2f10cff) | Litmushiring \* | SF Bay Area | $70k-$90k | 27d ago | General operations role |
-| 46 | 46 | [City Operations Associate](https://job-boards.greenhouse.io/cssmerge/jobs/8949087002) | ATOMS Careers page \* | SF Bay Area | $62k-$71k | 28d ago | General operations role; entry-level title; requires 1+ yrs `entry-level, requires 1+ yrs` |
-| 47 | 45 | [Business Operations Associate](https://jobs.lever.co/schmidt-entities/dcc87b43-9fcb-4dbb-8deb-b5de0b35b213) | Schmidt entities \* | New York City | $110k-$125k | 21d ago | General operations role; entry-level title `entry-level` |
-| 48 | 45 | [Operations Analyst, Enterprise](https://jobs.ashbyhq.com/Cape/c6c7f8aa-554f-4262-b683-a8fad3d03ac9) | Cape \* | New York City | $100k-$110k | 13d ago | General operations role; entry-level title; prefers 1+ yrs `entry-level, prefers 1+ yrs` |
-| 49 | 45 | [Business Operations Associate](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/248ee42c-f303-478d-ac60-34179560ab65) | Superhuman 20Platform 20Inc \* | New York City | $118k-$163k | 29d ago | General operations role; entry-level title `entry-level` |
+| 45 | 49 | [Associate Manager, Strategy & Operations, DoorDash for Business](https://job-boards.greenhouse.io/doordashusa/jobs/8439113) | DoorDash | New York City | $105k-$155k | 13d ago | General operations role; entry-level title; prefers 3+ yrs `entry-level, prefers 3+ yrs` |
+| 46 | 48 | [Operations Coordinator - Technical Nuclear Forensics - Active Clearance Required](https://jobs.smartrecruiters.com/LLNL/3743990017442996) | LLNL \* | SF Bay Area | $129k-$196k | 1d ago | General operations role |
+| 47 | 48 | [Executive Operations Associate, Office of the CEO](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/3e74189a-f1b6-4be0-bfc1-e1948d87af83) | Superhuman 20Platform 20Inc \* | SF Bay Area | $118k-$163k | 8d ago | General operations role; entry-level title `entry-level` |
+| 48 | 48 | [Project Planner](https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Remote--Travel/Project-Planner_R8629) | Symbotic \* | Remote (US) | - | 15d ago | Adjacent supply chain role; pay not listed |
+| 49 | 48 | [Product Operations Specialist](https://job-boards.greenhouse.io/kikoff/jobs/4524378009) | Kikoff \* | SF Bay Area | $103k-$122k | 21d ago | General operations role; requires 0+ yrs `requires 0+ yrs` |
+| 50 | 47 | [Procurement Specialist](https://jobs.ashbyhq.com/lumbermanufactory/4309c3e4-66ca-4452-aea1-64667627f545) | Lumbermanufactory \* | Remote (US) | $81k-$115k | 16d ago | Adjacent supply chain role; requires 3+ yrs `requires 3+ yrs` |
+| 51 | 46 | [Founding Business Operations](https://jobs.ashbyhq.com/litmushiring/2555a8fb-a7a2-421e-a97c-9949c2f10cff) | Litmushiring \* | SF Bay Area | $70k-$90k | 28d ago | General operations role |
+| 52 | 46 | [City Operations Associate](https://job-boards.greenhouse.io/cssmerge/jobs/8949087002) | ATOMS Careers page \* | SF Bay Area | $62k-$71k | 29d ago | General operations role; entry-level title; requires 1+ yrs `entry-level, requires 1+ yrs` |
+| 53 | 45 | **NEW** [Deal Operations Analyst](https://jobs.ashbyhq.com/harvey/543f6981-bd10-4a81-9b5b-7be2582dbf59) | Harvey \* | New York City | $108k-$149k | 1d ago | General operations role; entry-level title; requires 2+ yrs `entry-level, requires 2+ yrs` |
+| 54 | 45 | [Business Operations Associate](https://jobs.lever.co/schmidt-entities/dcc87b43-9fcb-4dbb-8deb-b5de0b35b213) | Schmidt entities \* | New York City | $110k-$125k | 22d ago | General operations role; entry-level title `entry-level` |
+| 55 | 45 | [Operations Analyst, Enterprise](https://jobs.ashbyhq.com/Cape/c6c7f8aa-554f-4262-b683-a8fad3d03ac9) | Cape \* | New York City | $100k-$110k | 14d ago | General operations role; entry-level title; prefers 1+ yrs `entry-level, prefers 1+ yrs` |
+| 56 | 45 | [Business Operations Associate](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/248ee42c-f303-478d-ac60-34179560ab65) | Superhuman 20Platform 20Inc \* | New York City | $118k-$163k | 30d ago | General operations role; entry-level title `entry-level` |
 
 \* found by automatic company discovery (not on your list)
 
@@ -100,7 +107,7 @@ Updated Tue Dec 15, 2026: **49 open roles**, ranked by fit, **5 new today**. 26 
 - Impossible Foods: 0 postings in your field
 - Instacart: 0 postings in your field
 - Intel: ERROR busy (workday:intel.wd1.myworkdayjobs.com/External HTTP 0)
-- Intuitive Surgical: 0 postings in your field
+- Intuitive Surgical: 1 postings in your field
 - KEEN: 0 postings in your field
 - KLA: ERROR busy (workday:kla.wd1.myworkdayjobs.com/Search HTTP 0)
 - Kraft Heinz: ERROR busy (workday:heinz.wd1.myworkdayjobs.com/KraftHeinz_Careers HTTP 0)
@@ -131,9 +138,9 @@ Updated Tue Dec 15, 2026: **49 open roles**, ranked by fit, **5 new today**. 26 
 - Western Digital: 2 postings in your field
 - Zipline: 1 postings in your field
 - [Simplify] 2 listings in your field and cities
-- [Zapply] 2 listings in your field and cities
-- [company discovery] found 14 new job boards (4608 in the discovered set)
-- [discovered boards] swept 203 of 4608, 184 postings in your field, 0 failed, 929 busy (retried next run), 323 left for tomorrow (time limit); errors: workday 0 x929; new matches from: Atoms, Cssmerge, Davidyurman, Gitlab, LLNL, Skechers
+- [Zapply] 0 listings in your field and cities
+- [company discovery] found 9 new job boards (4617 in the discovered set)
+- [discovered boards] swept 610 of 4615, 235 postings in your field, 6 failed, 2 dropped, 939 busy (retried next run); errors: workday 0 x938, workday 403 x1, ashby unavailable (ashby:astral x1, ashby unavailable (ashby:avora-agency x1, ashby unavailable (ashby:axiom x1, ashby unavailable (ashby:cursor x1; new matches from: 1x, Harvey, NorthwesternMedicine, Uline
 - project44: 0 postings in your field
 
 </details>
