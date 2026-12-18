@@ -9,7 +9,7 @@
   ],
   "job_id": "be0af30f-be0c-44ec-917c-33a58359eefb",
   "key": "ashby:1x:be0af30f-be0c-44ec-917c-33a58359eefb",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "San Carlos, CA",
    "Hayward, CA"
@@ -40,7 +40,7 @@
   ],
   "job_id": "9b10b860-a380-4415-93af-8b0b54f6fcda",
   "key": "ashby:3y health:9b10b860-a380-4415-93af-8b0b54f6fcda",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "Remote - US"
   ],
@@ -70,7 +70,7 @@
   ],
   "job_id": "1c5e60d7-1c69-4357-93df-9443350d2329",
   "key": "ashby:Antioch:1c5e60d7-1c69-4357-93df-9443350d2329",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "New York City (in-person)"
   ],
@@ -100,7 +100,7 @@
   ],
   "job_id": "c490ee87-d220-4971-be06-f75729d06099",
   "key": "ashby:Applied:c490ee87-d220-4971-be06-f75729d06099",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "Sunnyvale"
   ],
@@ -129,7 +129,7 @@
   ],
   "job_id": "d2ec29d9-1bca-44e4-99d9-a3acb1a875e9",
   "key": "ashby:Arq:d2ec29d9-1bca-44e4-99d9-a3acb1a875e9",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "New York",
    "Mexico City",
@@ -164,7 +164,7 @@
   ],
   "job_id": "32764b16-19d5-4130-89b3-1cd94c432099",
   "key": "ashby:Aureliussystems:32764b16-19d5-4130-89b3-1cd94c432099",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "San Francisco"
   ],
@@ -194,7 +194,7 @@
   ],
   "job_id": "9120b805-9b3a-45eb-ba05-9b6890877472",
   "key": "ashby:Baseten:9120b805-9b3a-45eb-ba05-9b6890877472",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "San Francisco"
   ],
@@ -224,7 +224,7 @@
   ],
   "job_id": "18e40048-fa0a-4118-ae3f-cafd38c59289",
   "key": "ashby:Basis research:18e40048-fa0a-4118-ae3f-cafd38c59289",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "New York Office"
   ],
@@ -284,7 +284,7 @@
   ],
   "job_id": "591e0e27-2ade-46f1-896e-d199b6564040",
   "key": "ashby:Bjakcareer:591e0e27-2ade-46f1-896e-d199b6564040",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "United States"
   ],
@@ -314,7 +314,7 @@
   ],
   "job_id": "8a7d5a94-fecd-45a7-9a64-48720976fbc0",
   "key": "ashby:Brainco:8a7d5a94-fecd-45a7-9a64-48720976fbc0",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "San Francisco Bay Area"
   ],
@@ -344,7 +344,7 @@
   ],
   "job_id": "c6c7f8aa-554f-4262-b683-a8fad3d03ac9",
   "key": "ashby:Cape:c6c7f8aa-554f-4262-b683-a8fad3d03ac9",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "Hybrid: New York, NY"
   ],
@@ -374,7 +374,7 @@
   ],
   "job_id": "5f591307-618b-4f58-9939-482592f8f69f",
   "key": "ashby:Clarium:5f591307-618b-4f58-9939-482592f8f69f",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "Remote/US"
   ],
@@ -433,7 +433,7 @@
   ],
   "job_id": "992fe794-1414-4eb6-b9fd-d245fba0c9a8",
   "key": "ashby:Clera:992fe794-1414-4eb6-b9fd-d245fba0c9a8",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "remote"
   ],
@@ -452,6 +452,37 @@
   "verdict": "",
   "why": "General operations role; entry-level title"
  },
+ "ashby:Clickhouse:685848f9-336f-4331-bfab-31b6acaf2a9f": {
+  "ats": "ashby",
+  "company": "Clickhouse",
+  "concerns": "",
+  "first_seen": "2026-12-18",
+  "flags": [
+   "general",
+   "stretch",
+   "entry"
+  ],
+  "job_id": "685848f9-336f-4331-bfab-31b6acaf2a9f",
+  "key": "ashby:Clickhouse:685848f9-336f-4331-bfab-31b6acaf2a9f",
+  "last_seen": "2026-12-18",
+  "locations": [
+   "United States"
+  ],
+  "metro": "Remote (US)",
+  "min_years": 3,
+  "origin": "universe",
+  "posted": "2026-12-17",
+  "pref_years": null,
+  "remote": true,
+  "salary_max": 130000,
+  "salary_min": 115000,
+  "score": 21,
+  "time_type": "FullTime",
+  "title": "Commercial Operations Analyst ",
+  "url": "https://jobs.ashbyhq.com/clickhouse/685848f9-336f-4331-bfab-31b6acaf2a9f",
+  "verdict": "",
+  "why": "General operations role; entry-level title; requires 3+ yrs"
+ },
  "ashby:Concoursetech:4f6def1b-78e1-480d-a336-f3bb9da87650": {
   "ats": "ashby",
   "company": "Concoursetech",
@@ -462,7 +493,7 @@
   ],
   "job_id": "4f6def1b-78e1-480d-a336-f3bb9da87650",
   "key": "ashby:Concoursetech:4f6def1b-78e1-480d-a336-f3bb9da87650",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "New York City"
   ],
@@ -491,7 +522,7 @@
   ],
   "job_id": "367b0cde-835a-402e-9413-56ed1b224774",
   "key": "ashby:Corvus robotics:367b0cde-835a-402e-9413-56ed1b224774",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "Mountain View, CA"
   ],
@@ -521,7 +552,7 @@
   ],
   "job_id": "1c396095-6fa7-4f18-a7d9-c40581a4f096",
   "key": "ashby:Crosby:1c396095-6fa7-4f18-a7d9-c40581a4f096",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "New York City"
   ],
@@ -581,7 +612,7 @@
   ],
   "job_id": "477872e8-44ba-430f-8efc-ad239e7acd69",
   "key": "ashby:Dyna robotics:477872e8-44ba-430f-8efc-ad239e7acd69",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "Redwood City, CA"
   ],
@@ -646,7 +677,7 @@
   ],
   "job_id": "ace2ba35-b2fa-41a2-a3da-e9279241d3da",
   "key": "ashby:EliseAI:ace2ba35-b2fa-41a2-a3da-e9279241d3da",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "New York City",
    "Toronto"
@@ -678,7 +709,7 @@
   ],
   "job_id": "e457e765-0dc8-4b31-bc9c-872e5aae045a",
   "key": "ashby:Ellipsis health:e457e765-0dc8-4b31-bc9c-872e5aae045a",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "New York - Hybrid"
   ],
@@ -708,7 +739,7 @@
   ],
   "job_id": "9ec50e5b-2893-40fb-9501-f4de801d5946",
   "key": "ashby:Equip:9ec50e5b-2893-40fb-9501-f4de801d5946",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "Remote - USA"
   ],
@@ -737,7 +768,7 @@
   ],
   "job_id": "7889e1f6-5903-4557-9482-37279b8d1a77",
   "key": "ashby:Fluidstack:7889e1f6-5903-4557-9482-37279b8d1a77",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "San Francisco, CA"
   ],
@@ -766,7 +797,7 @@
   ],
   "job_id": "5e14a5b8-3f81-4c22-b579-c8acbd6133e0",
   "key": "ashby:Fortell:5e14a5b8-3f81-4c22-b579-c8acbd6133e0",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "New York"
   ],
@@ -796,7 +827,7 @@
   ],
   "job_id": "9e0c7b30-94a0-4b5c-a9e5-df30a588b398",
   "key": "ashby:Fortell:9e0c7b30-94a0-4b5c-a9e5-df30a588b398",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "New York"
   ],
@@ -856,7 +887,7 @@
   ],
   "job_id": "22dea7af-1808-4375-9751-987c1a17f54d",
   "key": "ashby:Harperinsure:22dea7af-1808-4375-9751-987c1a17f54d",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "San Francisco",
    "Atlanta"
@@ -887,7 +918,7 @@
   ],
   "job_id": "2ccccf84-18e7-427b-a9d2-78752ffd0afd",
   "key": "ashby:Harvey:2ccccf84-18e7-427b-a9d2-78752ffd0afd",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "San Francisco"
   ],
@@ -917,7 +948,7 @@
   ],
   "job_id": "543f6981-bd10-4a81-9b5b-7be2582dbf59",
   "key": "ashby:Harvey:543f6981-bd10-4a81-9b5b-7be2582dbf59",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "New York"
   ],
@@ -947,7 +978,7 @@
   ],
   "job_id": "6f36b83d-5941-46ec-8eb4-67dc0cf42ffc",
   "key": "ashby:Hims and hers:6f36b83d-5941-46ec-8eb4-67dc0cf42ffc",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "US - Remote"
   ],
@@ -1008,7 +1039,7 @@
   ],
   "job_id": "31740cb2-0e16-46f5-a609-11d77bbd1b2f",
   "key": "ashby:Horizon3ai:31740cb2-0e16-46f5-a609-11d77bbd1b2f",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "US, Remote"
   ],
@@ -1101,7 +1132,7 @@
   ],
   "job_id": "2555a8fb-a7a2-421e-a97c-9949c2f10cff",
   "key": "ashby:Litmushiring:2555a8fb-a7a2-421e-a97c-9949c2f10cff",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "San Francisco"
   ],
@@ -1222,7 +1253,7 @@
   ],
   "job_id": "106ae0f0-f34d-4c85-be8e-2badd0306b29",
   "key": "ashby:Nidus technologies:106ae0f0-f34d-4c85-be8e-2badd0306b29",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "New York City"
   ],
@@ -1252,7 +1283,7 @@
   ],
   "job_id": "802a8a78-d307-4ee3-a3de-a06a7c651642",
   "key": "ashby:Niramedical:802a8a78-d307-4ee3-a3de-a06a7c651642",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "Remote"
   ],
@@ -1282,7 +1313,7 @@
   ],
   "job_id": "459ad232-b82d-4799-a711-c7d7c91a747c",
   "key": "ashby:Nubank:459ad232-b82d-4799-a711-c7d7c91a747c",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "Palo Alto",
    "Miami"
@@ -1342,7 +1373,7 @@
   ],
   "job_id": "515835a3-73ba-4a25-b7a1-db3ab4471b96",
   "key": "ashby:Pliant:515835a3-73ba-4a25-b7a1-db3ab4471b96",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "New York, United States (Hybrid)"
   ],
@@ -1402,7 +1433,7 @@
   ],
   "job_id": "31bd9e9e-102f-4051-abc1-22cdd7d9617a",
   "key": "ashby:Ramp:31bd9e9e-102f-4051-abc1-22cdd7d9617a",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "New York, NY (HQ)",
    "San Francisco, CA"
@@ -1463,7 +1494,7 @@
   ],
   "job_id": "e541893a-6457-4947-9e1e-b687f506713f",
   "key": "ashby:Rivet:e541893a-6457-4947-9e1e-b687f506713f",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "San Jose, CA"
   ],
@@ -1493,7 +1524,7 @@
   ],
   "job_id": "c1cf71a2-de2c-47af-b255-995aeef292a0",
   "key": "ashby:Sereact:c1cf71a2-de2c-47af-b255-995aeef292a0",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "Boston, Massachusetts"
   ],
@@ -1524,7 +1555,7 @@
   ],
   "job_id": "03424869-528d-4db1-b099-5d7f736d1a39",
   "key": "ashby:Sierra:03424869-528d-4db1-b099-5d7f736d1a39",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "San Francisco, CA"
   ],
@@ -1554,7 +1585,7 @@
   ],
   "job_id": "ff028e8c-4406-4888-bfef-69646be37cb8",
   "key": "ashby:Sierra:ff028e8c-4406-4888-bfef-69646be37cb8",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "San Francisco, CA"
   ],
@@ -1643,7 +1674,7 @@
   ],
   "job_id": "e6ba0f80-e2a5-4532-9fae-01f0b19ea28f",
   "key": "ashby:Specter:e6ba0f80-e2a5-4532-9fae-01f0b19ea28f",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "San Francisco"
   ],
@@ -1673,7 +1704,7 @@
   ],
   "job_id": "ea30547b-3296-40e2-a07a-ead8cea1edaa",
   "key": "ashby:Super com:ea30547b-3296-40e2-a07a-ead8cea1edaa",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "Canada",
    "United States"
@@ -1734,7 +1765,7 @@
   ],
   "job_id": "248ee42c-f303-478d-ac60-34179560ab65",
   "key": "ashby:Superhuman 20Platform 20Inc:248ee42c-f303-478d-ac60-34179560ab65",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "Hub - New York"
   ],
@@ -1764,7 +1795,7 @@
   ],
   "job_id": "3e74189a-f1b6-4be0-bfc1-e1948d87af83",
   "key": "ashby:Superhuman 20Platform 20Inc:3e74189a-f1b6-4be0-bfc1-e1948d87af83",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "Hub - San Francisco"
   ],
@@ -1824,7 +1855,7 @@
   ],
   "job_id": "22b7f0dc-b06a-427b-995b-ea92c14b5bcd",
   "key": "ashby:Tractable:22b7f0dc-b06a-427b-995b-ea92c14b5bcd",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "United States"
   ],
@@ -1884,7 +1915,7 @@
   ],
   "job_id": "ff7c6f4c-1dee-4e3c-b4c7-448203c6a526",
   "key": "ashby:Trm labs:ff7c6f4c-1dee-4e3c-b4c7-448203c6a526",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "United States"
   ],
@@ -1945,7 +1976,7 @@
   ],
   "job_id": "4517876009",
   "key": "greenhouse:10alabs:4517876009",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "San Francisco CA",
    "10a Labs "
@@ -2100,7 +2131,7 @@
   ],
   "job_id": "5316170007",
   "key": "greenhouse:Andurilindustries:5316170007",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "Waltham, Massachusetts, United States"
   ],
@@ -2131,7 +2162,7 @@
   ],
   "job_id": "5316282007",
   "key": "greenhouse:Andurilindustries:5316282007",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "Quincy, Massachusetts, United States"
   ],
@@ -2225,7 +2256,7 @@
   ],
   "job_id": "5507727008",
   "key": "greenhouse:Anthropic:5507727008",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "New York City, NY; San Francisco, CA; Washington, DC",
    "US"
@@ -2257,7 +2288,7 @@
   ],
   "job_id": "4723320006",
   "key": "greenhouse:Applovin:4723320006",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "Palo Alto, CA"
   ],
@@ -2286,7 +2317,7 @@
   ],
   "job_id": "7805058003",
   "key": "greenhouse:Archer Aviation:7805058003",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "San Jose, California, United States"
   ],
@@ -2316,7 +2347,7 @@
   ],
   "job_id": "8216755003",
   "key": "greenhouse:Archer Aviation:8216755003",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "San Jose, California, United States"
   ],
@@ -2411,7 +2442,7 @@
   ],
   "job_id": "8980654002",
   "key": "greenhouse:Atoms:8980654002",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "San Francisco, CA",
    "San Francisco, California, United States"
@@ -2443,7 +2474,7 @@
   ],
   "job_id": "8980724002",
   "key": "greenhouse:Atoms:8980724002",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "San Francisco, CA",
    "San Francisco, California, United States"
@@ -2476,7 +2507,7 @@
   ],
   "job_id": "8203578003",
   "key": "greenhouse:Axon:8203578003",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "San Francisco, California, United States",
    "Scottsdale, Arizona, United States"
@@ -2509,7 +2540,7 @@
   ],
   "job_id": "8203581003",
   "key": "greenhouse:Axon:8203581003",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "Boston, Massachusetts, United States",
    "Scottsdale, Arizona, United States"
@@ -2542,7 +2573,7 @@
   ],
   "job_id": "8203588003",
   "key": "greenhouse:Axon:8203588003",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "New York-Office(27th St)",
    "Scottsdale, Arizona, United States"
@@ -2574,7 +2605,7 @@
   ],
   "job_id": "8949087002",
   "key": "greenhouse:Cssmerge:8949087002",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "San Francisco, CA",
    "San Francisco, California, United States"
@@ -2640,7 +2671,7 @@
   ],
   "job_id": "8980655002",
   "key": "greenhouse:Cssmerge:8980655002",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "San Francisco, CA",
    "San Francisco, California, United States"
@@ -2672,7 +2703,7 @@
   ],
   "job_id": "8980725002",
   "key": "greenhouse:Cssmerge:8980725002",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "San Francisco, CA",
    "San Francisco, California, United States"
@@ -2797,7 +2828,7 @@
   ],
   "job_id": "8356727",
   "key": "greenhouse:DoorDash:8356727",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "San Francisco, CA; New York, NY",
    "San Francisco, CA"
@@ -2829,7 +2860,7 @@
   ],
   "job_id": "8368010",
   "key": "greenhouse:DoorDash:8368010",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "New York, NY",
    "New York"
@@ -2860,7 +2891,7 @@
   ],
   "job_id": "8430275",
   "key": "greenhouse:DoorDash:8430275",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "Sunnyvale, CA"
   ],
@@ -2890,7 +2921,7 @@
   ],
   "job_id": "8439113",
   "key": "greenhouse:DoorDash:8439113",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "New York, NY",
    "New York"
@@ -2922,7 +2953,7 @@
   ],
   "job_id": "8496942",
   "key": "greenhouse:DoorDash:8496942",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "San Francisco, CA; New York, NY; Seattle, WA; Miami, FL; Los Angeles, CA; Denver, CO; Washington, DC; Tempe, AZ; Chicago, IL",
    "San Francisco, CA"
@@ -2954,7 +2985,7 @@
   ],
   "job_id": "8496954",
   "key": "greenhouse:DoorDash:8496954",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "Atlanta, GA; New York, NY; San Francisco, CA; Phoenix, AZ",
    "San Francisco, CA"
@@ -2987,7 +3018,7 @@
   ],
   "job_id": "8383502",
   "key": "greenhouse:Enova:8383502",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "Chicago, IL ",
    "175 W. Jackson Blvd Chicago, IL 60604"
@@ -3019,7 +3050,7 @@
   ],
   "job_id": "4760465005",
   "key": "greenhouse:Evio:4760465005",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "Remote, United States",
    "Remote (United States)"
@@ -3146,7 +3177,7 @@
   ],
   "job_id": "4724920006",
   "key": "greenhouse:Figureai:4724920006",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "San Jose, CA",
    "San Jose, California, United States"
@@ -3178,7 +3209,7 @@
   ],
   "job_id": "6228319004",
   "key": "greenhouse:Focusfinancialpartners:6228319004",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "Boston, MA",
    "Boston, Massachusetts, United States"
@@ -3271,7 +3302,7 @@
   ],
   "job_id": "8950794002",
   "key": "greenhouse:Gitlab:8950794002",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "Remote, United States",
    "United States of America"
@@ -3302,7 +3333,7 @@
   ],
   "job_id": "4509396009",
   "key": "greenhouse:Instalilyai:4509396009",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "New York City",
    "New York, New York, United States"
@@ -3333,7 +3364,7 @@
   ],
   "job_id": "4524378009",
   "key": "greenhouse:Kikoff:4524378009",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "San Francisco",
    "San Francisco, California, United States"
@@ -3365,7 +3396,7 @@
   ],
   "job_id": "5457593008",
   "key": "greenhouse:Moxxidigital:5457593008",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "New York, New York ",
    "New York, New York, United States"
@@ -3430,7 +3461,7 @@
   ],
   "job_id": "8263932",
   "key": "greenhouse:Planetlabs:8263932",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "San Francisco, CA",
    "San Francisco Office"
@@ -3494,7 +3525,7 @@
   ],
   "job_id": "4752680005",
   "key": "greenhouse:Rackner:4752680005",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "Remote \u2014 United States",
    "Falls Church, Virginia, United States"
@@ -3649,7 +3680,7 @@
   ],
   "job_id": "8967351002",
   "key": "greenhouse:Spacex:8967351002",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "Palo Alto, CA",
    "Palo Alto, California, United States"
@@ -3681,7 +3712,7 @@
   ],
   "job_id": "5316600007",
   "key": "greenhouse:Srsacquiom:5316600007",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "Remote - United States"
   ],
@@ -3711,7 +3742,7 @@
   ],
   "job_id": "5320148007",
   "key": "greenhouse:Thetradedesk:5320148007",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "New York",
    "San Jose"
@@ -3776,7 +3807,7 @@
   ],
   "job_id": "4488454009",
   "key": "greenhouse:Vailexa:4488454009",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "Irving, TX or Santa Clara, CA",
    "Plano, Texas, United States"
@@ -3808,7 +3839,7 @@
   ],
   "job_id": "5275085007",
   "key": "greenhouse:Verkada:5275085007",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "San Mateo, CA United States",
    "San Mateo, California, United States"
@@ -3840,7 +3871,7 @@
   ],
   "job_id": "8202469003",
   "key": "greenhouse:Wheely:8202469003",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "New York, New York, United States"
   ],
@@ -3900,7 +3931,7 @@
   ],
   "job_id": "b000e904-0c59-4c81-b7ad-a6f2844a94d6",
   "key": "lever:Hive:b000e904-0c59-4c81-b7ad-a6f2844a94d6",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "San Francisco"
   ],
@@ -3930,7 +3961,7 @@
   ],
   "job_id": "dcc87b43-9fcb-4dbb-8deb-b5de0b35b213",
   "key": "lever:Schmidt entities:dcc87b43-9fcb-4dbb-8deb-b5de0b35b213",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "New York, NY"
   ],
@@ -3960,7 +3991,7 @@
   ],
   "job_id": "dbcf2a4a-165b-4aae-a609-2e9ed8f0b879",
   "key": "lever:Thinkahead:dbcf2a4a-165b-4aae-a609-2e9ed8f0b879",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "New York, New York"
   ],
@@ -4085,7 +4116,7 @@
   ],
   "job_id": "d2e78437-ff58-4045-a50d-19dcb906c1a4",
   "key": "lever:Wwprosolutions:d2e78437-ff58-4045-a50d-19dcb906c1a4",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "Malta, New York"
   ],
@@ -4116,7 +4147,7 @@
   ],
   "job_id": "9b088854-b5e0-49e2-a368-e82220c0b375",
   "key": "lever:Zoox:9b088854-b5e0-49e2-a368-e82220c0b375",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "Hayward, CA"
   ],
@@ -4176,7 +4207,7 @@
   ],
   "job_id": "744000165033529",
   "key": "smartrecruiters:AECOM2:744000165033529",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "San Francisco, CA, us"
   ],
@@ -4297,7 +4328,7 @@
   ],
   "job_id": "3743990017292014",
   "key": "smartrecruiters:AbbVie:3743990017292014",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "North Chicago, IL, us"
   ],
@@ -4326,7 +4357,7 @@
   ],
   "job_id": "3743990016806046",
   "key": "smartrecruiters:CircleLogistics1:3743990016806046",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "Remote, OR, us (Remote)"
   ],
@@ -4417,7 +4448,7 @@
   ],
   "job_id": "3743990017296126",
   "key": "smartrecruiters:CityAndCountyOfSanFrancisco1:3743990017296126",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "San Francisco, CA, us"
   ],
@@ -4446,7 +4477,7 @@
   ],
   "job_id": "744000166499089",
   "key": "smartrecruiters:EVERSANA1:744000166499089",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "New York, NY, us (Remote)"
   ],
@@ -4476,7 +4507,7 @@
   ],
   "job_id": "744000166499179",
   "key": "smartrecruiters:EVERSANA1:744000166499179",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "New York, NY, us (Remote)"
   ],
@@ -4505,7 +4536,7 @@
   ],
   "job_id": "3743990016991246",
   "key": "smartrecruiters:HarvardUniversity:3743990016991246",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "Cambridge, MA, us"
   ],
@@ -4534,7 +4565,7 @@
   ],
   "job_id": "3743990017407636",
   "key": "smartrecruiters:HarvardUniversity:3743990017407636",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "Cambridge, MA, us"
   ],
@@ -4653,7 +4684,7 @@
   ],
   "job_id": "3743990016985111",
   "key": "smartrecruiters:LLNL:3743990016985111",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "Livermore, CA, us"
   ],
@@ -4682,7 +4713,7 @@
   ],
   "job_id": "3743990017442996",
   "key": "smartrecruiters:LLNL:3743990017442996",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "Livermore, CA, us"
   ],
@@ -4711,7 +4742,7 @@
   ],
   "job_id": "744000160796271",
   "key": "smartrecruiters:MattelInc:744000160796271",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "East Aurora, NEW YORK, us"
   ],
@@ -4860,7 +4891,7 @@
   ],
   "job_id": "744000167315986",
   "key": "smartrecruiters:NorthwesternMedicine:744000167315986",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "Chicago, IL, us"
   ],
@@ -4890,7 +4921,7 @@
   ],
   "job_id": "744000167485289",
   "key": "smartrecruiters:NorthwesternMedicine:744000167485289",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "Chicago, IL, us"
   ],
@@ -4919,7 +4950,7 @@
   ],
   "job_id": "744000159742499",
   "key": "smartrecruiters:Tenergy:744000159742499",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "Fremont, CA, us"
   ],
@@ -4979,7 +5010,7 @@
   ],
   "job_id": "744000167740139",
   "key": "smartrecruiters:TurnerTownsend:744000167740139",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "New York, New York, us"
   ],
@@ -5038,7 +5069,7 @@
   ],
   "job_id": "744000160924891",
   "key": "smartrecruiters:Western Digital:744000160924891",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "San Jose, CA, us"
   ],
@@ -5067,7 +5098,7 @@
   ],
   "job_id": "744000166574539",
   "key": "smartrecruiters:Western Digital:744000166574539",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "San Jose, CA, us"
   ],
@@ -5097,7 +5128,7 @@
   ],
   "job_id": "Inventory-Control-Specialist-I_JR100461",
   "key": "workday:Biamp:Inventory-Control-Specialist-I_JR100461",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "Tigard, OR"
   ],
@@ -5791,7 +5822,7 @@
   ],
   "job_id": "Supply-Planner_R0006297",
   "key": "workday:Helenoftroy:Supply-Planner_R0006297",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-18",
   "locations": [
    "USA - Marlborough, Massachusetts"
   ],
@@ -6146,6 +6177,107 @@
   "verdict": "",
   "why": "Adjacent supply chain role; pay not listed"
  },
+ "workday:Qnity:Warehouse-Specialist_251874W": {
+  "ats": "workday",
+  "company": "Qnity",
+  "concerns": "",
+  "first_seen": "2026-12-18",
+  "flags": [
+   "adjacent"
+  ],
+  "job_id": "Warehouse-Specialist_251874W",
+  "key": "workday:Qnity:Warehouse-Specialist_251874W",
+  "last_seen": "2026-12-18",
+  "locations": [
+   "Schaumburg, Illinois"
+  ],
+  "metro": "Chicago",
+  "min_years": 1,
+  "origin": "universe",
+  "posted": "2026-12-07",
+  "pref_years": null,
+  "remote": false,
+  "salary_max": null,
+  "salary_min": null,
+  "score": 60,
+  "time_type": "Full time",
+  "title": "Warehouse Specialist",
+  "url": "https://qnity.wd503.myworkdayjobs.com/Jobs/job/Schaumburg-Illinois/Warehouse-Specialist_251874W",
+  "verdict": "",
+  "why": "Adjacent supply chain role; requires 1+ yrs; pay not listed"
+ },
+ "workday:Qnity:XMLNAME-2027-Early-Career-2-5-Years-LEAP-Rotational-Program-Supply-Chain_252539W": {
+  "ats": "workday",
+  "company": "Qnity",
+  "concerns": "",
+  "first_seen": "2026-12-18",
+  "flags": [
+   "core",
+   "entry"
+  ],
+  "job_id": "XMLNAME-2027-Early-Career-2-5-Years-LEAP-Rotational-Program-Supply-Chain_252539W",
+  "key": "workday:Qnity:XMLNAME-2027-Early-Career-2-5-Years-LEAP-Rotational-Program-Supply-Chain_252539W",
+  "last_seen": "2026-12-18",
+  "locations": [
+   "Wimington, Delaware",
+   "Marlborough, Massachusetts",
+   "Towanda, Pennsylvania",
+   "Pasadena, Texas",
+   "Newark, Delaware",
+   "Schaumburg, Illinois",
+   "Circleville, Ohio"
+  ],
+  "metro": "Boston",
+  "min_years": null,
+  "origin": "universe",
+  "posted": "2026-07-31",
+  "pref_years": 2,
+  "remote": false,
+  "salary_max": null,
+  "salary_min": null,
+  "score": 86,
+  "time_type": "Full time",
+  "title": "Early Career 2-5 Years LEAP Rotational Program Supply Chain",
+  "url": "https://qnity.wd503.myworkdayjobs.com/Jobs/job/Wimington-Delaware/XMLNAME-2027-Early-Career-2-5-Years-LEAP-Rotational-Program-Supply-Chain_252539W",
+  "verdict": "",
+  "why": "Core planning/supply chain role; entry-level title; prefers 2+ yrs; pay not listed"
+ },
+ "workday:Qnity:XMLNAME-2027-Entry-Level-Rotational-Program-Supply-Chain---LEAP_252537W-1": {
+  "ats": "workday",
+  "company": "Qnity",
+  "concerns": "",
+  "first_seen": "2026-12-18",
+  "flags": [
+   "core",
+   "entry"
+  ],
+  "job_id": "XMLNAME-2027-Entry-Level-Rotational-Program-Supply-Chain---LEAP_252537W-1",
+  "key": "workday:Qnity:XMLNAME-2027-Entry-Level-Rotational-Program-Supply-Chain---LEAP_252537W-1",
+  "last_seen": "2026-12-18",
+  "locations": [
+   "Wimington, Delaware",
+   "Marlborough, Massachusetts",
+   "Towanda, Pennsylvania",
+   "Pasadena, Texas",
+   "Newark, Delaware",
+   "Schaumburg, Illinois",
+   "Circleville, Ohio"
+  ],
+  "metro": "Boston",
+  "min_years": null,
+  "origin": "universe",
+  "posted": "2026-07-31",
+  "pref_years": null,
+  "remote": false,
+  "salary_max": null,
+  "salary_min": null,
+  "score": 86,
+  "time_type": "Full time",
+  "title": "2027 Entry Level Rotational Program Supply Chain - LEAP",
+  "url": "https://qnity.wd503.myworkdayjobs.com/Jobs/job/Wimington-Delaware/XMLNAME-2027-Entry-Level-Rotational-Program-Supply-Chain---LEAP_252537W-1",
+  "verdict": "",
+  "why": "Core planning/supply chain role; entry-level title; pay not listed"
+ },
  "workday:Rb:Cash-Operations-Specialist-I_R-0000034034-1": {
   "ats": "workday",
   "company": "Rb",
@@ -6216,7 +6348,7 @@
   ],
   "job_id": "Procurement-Payables-Administrator_JR160",
   "key": "workday:Rfcuny:Procurement-Payables-Administrator_JR160",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "New York, NY"
   ],
@@ -6424,7 +6556,7 @@
   ],
   "job_id": "Operations-Development-Program_R7969",
   "key": "workday:Symbotic:Operations-Development-Program_R7969",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-18",
   "locations": [
    "USA Remote & Travel"
   ],
@@ -6453,7 +6585,7 @@
   ],
   "job_id": "Project-Planner_R8629",
   "key": "workday:Symbotic:Project-Planner_R8629",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-18",
   "locations": [
    "USA Remote & Travel"
   ],
@@ -6611,7 +6743,7 @@
   ],
   "job_id": "Analyst--Procurement_JR24936",
   "key": "workday:Tapestry:Analyst--Procurement_JR24936",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "locations": [
    "New York, New York, USA (Corporate Headquarters)"
   ],
@@ -7185,6 +7317,37 @@
   "url": "https://zapply.jobs/l/d/sr-NBCUniversal3-744000163742661?s=gh-new-grad-jobs-2027",
   "verdict": "",
   "why": "Core planning/supply chain role; pay not listed"
+ },
+ "zapply:Oklo:6239167004": {
+  "ats": "zapply",
+  "company": "Oklo",
+  "concerns": "",
+  "first_seen": "2026-12-18",
+  "flags": [
+   "general",
+   "entry"
+  ],
+  "job_id": "6239167004",
+  "key": "zapply:Oklo:6239167004",
+  "last_seen": "2026-12-18",
+  "locations": [
+   "Santa Clara, CA or Remote"
+  ],
+  "metro": "SF Bay Area",
+  "min_years": 1,
+  "origin": "feed",
+  "posted": "2026-12-18",
+  "pref_years": 1,
+  "remote": true,
+  "salary_max": 100000.0,
+  "salary_min": 60000.0,
+  "score": 48,
+  "source": "Zapply",
+  "time_type": "",
+  "title": "Operations Associate",
+  "url": "https://job-boards.greenhouse.io/oklo/jobs/6239167004?utm_source=zapply",
+  "verdict": "",
+  "why": "General operations role; entry-level title; requires 1+ yrs"
  },
  "zapply:Wells Fargo:workday-wf-wellsfargojobs-R-587826": {
   "ats": "zapply",
